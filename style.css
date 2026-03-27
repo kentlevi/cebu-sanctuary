@@ -1,0 +1,203 @@
+/* 
+   Cebu Sanctuary: The Coastal Monolith Design System 
+   Creative North Star: "The Curated Earth"
+*/
+
+:root {
+    /* Color Tokens */
+    --primary-deep-jungle: #051b0e;
+    --primary-container: #1a3021;
+    --secondary-cerulean: #34637f;
+    --surface-warm-sand: #fff8f3;
+    --surface-container-high: #f5e6d3;
+    --surface-container-highest: #efe0cd;
+    --on-surface-black: #221a0f;
+    
+    /* Effects */
+    --glass-blur: 20px;
+    --ambient-shadow: 0 40px 80px rgba(34, 26, 15, 0.04);
+    --transition-standard: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Base Styles */
+body {
+    background-color: var(--surface-warm-sand);
+    color: var(--on-surface-black);
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Typography */
+.font-headline {
+    font-family: 'Noto Serif', serif;
+    letter-spacing: -0.02em;
+}
+
+.font-body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+.font-label {
+    font-family: 'Inter', sans-serif;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+/* Glassmorphism */
+.glass-nav {
+    background: rgba(255, 248, 243, 0.7);
+    backdrop-filter: blur(var(--glass-blur));
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+}
+
+/* The "No-Line" Rule & Ambient Shadows */
+.stacked-card {
+    background-color: #ffffff;
+    box-shadow: var(--ambient-shadow);
+    border: none !important;
+}
+
+/* Organic Shapes & Asymmetry */
+.organic-card {
+    border-radius: 3rem; /* xl */
+}
+
+.asymmetric-card {
+    border-top-left-radius: 3rem;
+    border-top-right-radius: 3rem;
+    border-bottom-right-radius: 3rem;
+    border-bottom-left-radius: 0.5rem; /* Broken corner */
+}
+
+/* Section Transitions (Tonal shifts instead of borders) */
+.bg-surface-sand {
+    background-color: var(--surface-container-high);
+}
+
+.bg-surface-journal {
+    background-color: var(--surface-container-highest);
+}
+
+/* Animations & Interactivity */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: var(--transition-standard);
+}
+
+.scroll-reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.hover-lift {
+    transition: var(--transition-standard);
+}
+
+.hover-lift:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 50px 100px rgba(34, 26, 15, 0.08);
+}
+
+/* Custom Primary Button (Stone & Silk) */
+.btn-primary {
+    background: linear-gradient(to bottom right, var(--primary-deep-jungle), var(--primary-container));
+    color: #ffffff;
+    border-radius: 3rem;
+    transition: var(--transition-standard);
+    box-shadow: 0 10px 20px rgba(5, 27, 14, 0.15);
+}
+
+.btn-primary:hover {
+    transform: scale(1.02);
+    box-shadow: 0 15px 30px rgba(5, 27, 14, 0.2);
+}
+
+/* Active Link Styling */
+.nav-link {
+    position: relative;
+    padding-bottom: 4px;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 3px;
+    background-color: var(--primary-deep-jungle);
+    border-radius: 50%;
+    transform: translateX(-50%);
+    transition: var(--transition-standard);
+    opacity: 0;
+}
+
+.nav-link.active {
+    color: var(--primary-deep-jungle) !important;
+}
+
+.nav-link.active::after {
+    width: 6px;
+    opacity: 1;
+}
+
+/* Organic Gallery Shapes */
+.organic-card-1, .organic-card-2, .organic-card-3 {
+    transition: border-radius 1s ease, box-shadow 1s ease;
+}
+
+.organic-card-1 { border-radius: 80% 20% 70% 30% / 30% 70% 20% 80%; }
+.organic-card-2 { border-radius: 2rem 6rem 2rem 6rem; }
+.organic-card-3 { border-radius: 4rem 1.5rem 4rem 1.5rem; }
+
+.grayscale-hover img {
+    filter: grayscale(100%);
+    transition: filter 1s ease, transform 1s ease;
+}
+
+.grayscale-hover:hover img {
+    filter: grayscale(0%);
+    transform: scale(1);
+}
+
+.gallery-overlay {
+    background: linear-gradient(to top, rgba(5, 27, 14, 0.7), transparent);
+    opacity: 0;
+    transition: opacity 0.6s ease;
+    pointer-events: none;
+}
+
+.grayscale-hover:hover .gallery-overlay {
+    opacity: 1;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--surface-warm-sand);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-deep-jungle);
+    border-radius: 0;
+}
+
+/* Parallax Utilities */
+.parallax-container {
+    overflow: hidden;
+}
+
+.parallax-img {
+    will-change: transform;
+    transition: transform 0.1s ease-out;
+}
+
+/* Large Spacing Scales */
+.section-gap {
+    padding-top: 7rem;
+    padding-bottom: 7rem;
+}

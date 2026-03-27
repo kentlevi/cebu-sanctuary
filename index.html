@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Cebu Sanctuary | Elevated Stillness</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="icon" type="image/png" href="./public/favicon.png?v=2"/>
+    <link rel="stylesheet" href="style.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#051b0e",
+                        "primary-container": "#1a3021",
+                        "secondary": "#34637f",
+                        "on-surface": "#221a0f",
+                        "surface-bright": "#fff8f3",
+                        "surface-container-high": "#f5e6d3",
+                        "outline-variant": "#c3c8c1",
+                    },
+                    fontFamily: {
+                        "headline": ["Noto Serif", "serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-surface-bright text-on-surface font-body selection:bg-primary/20 selection:text-primary overflow-x-hidden">
+    <!-- Top Navigation Bar (Glassmorphism + Dynamic) -->
+    <nav class="fixed top-0 left-0 w-full z-50 px-6 py-4">
+        <div class="max-w-[1440px] mx-auto glass-nav rounded-full px-8 py-3 flex items-center justify-between border border-outline-variant/15">
+            <div class="flex items-center gap-3">
+                <div class="size-6 text-primary flex items-center justify-center">
+                    <img src="./public/favicon.png?v=2" alt="Cebu Sanctuary Logo" class="w-full h-full object-contain">
+                </div>
+                <span class="font-headline font-black text-xl tracking-tight text-primary">Cebu Sanctuary</span>
+            </div>
+            <div class="hidden md:flex items-center gap-10">
+                <a class="nav-link font-label text-xs font-semibold tracking-widest text-on-surface hover:text-primary transition-colors" href="#sanctuaries">Sanctuaries</a>
+                <a class="nav-link font-label text-xs font-semibold tracking-widest text-on-surface hover:text-primary transition-colors" href="#immersions">Immersions</a>
+                <a class="nav-link font-label text-xs font-semibold tracking-widest text-on-surface hover:text-primary transition-colors" href="#story">Our Story</a>
+                <a class="nav-link font-label text-xs font-semibold tracking-widest text-on-surface hover:text-primary transition-colors" href="#journal">Journal</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <button class="btn-primary px-6 py-2 rounded-full text-xs font-bold tracking-widest transition-all hover:scale-105 active:scale-95 whitespace-nowrap">
+                    BOOK NOW
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Parallax + Editorial Overlap) -->
+    <header id="sanctuaries" class="relative w-full h-screen flex flex-col justify-end overflow-hidden">
+        <div class="absolute inset-0 z-0 overflow-hidden">
+            <video autoplay loop muted playsinline class="w-full h-full object-cover scale-105">
+                <source src="./public/images/video-hero.mp4" type="video/mp4">
+            </video>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#051b0e]/80 via-[#051b0e]/20 to-transparent"></div>
+        </div>
+        <div class="relative z-10 max-w-[1440px] mx-auto w-full px-10 pb-24 grid grid-cols-12 items-end gap-10">
+            <div class="col-span-12 lg:col-span-8 animate-in-up">
+                <h1 class="font-headline text-white text-7xl lg:text-[9rem] font-black leading-[0.8] tracking-[-0.04em] mb-12">
+                    Elevated<br/><span class="italic font-light">Stillness.</span>
+                </h1>
+                <p class="text-white/90 text-xl lg:text-2xl max-w-xl leading-relaxed font-light mb-16">
+                    Experience the profound quiet of our cliffside Kawa baths overlooking the infinite horizon. A sanctuary designed for radical rest.
+                </p>
+                <div class="flex flex-wrap gap-6">
+                    <button class="btn-primary px-10 py-5 text-lg font-bold tracking-widest whitespace-nowrap">
+                        RESERVE YOUR ESCAPE
+                    </button>
+                    <button class="bg-white/10 backdrop-blur-md text-white border border-white/20 px-10 py-5 rounded-full font-bold text-lg tracking-widest hover:bg-white/20 transition-all whitespace-nowrap">
+                        EXPLORE SANCTUARIES
+                    </button>
+                </div>
+            </div>
+            <!-- Testimonial Card (Physical Stacking + Ambient Shadow) -->
+            <div class="col-span-12 lg:col-span-4 lg:mb-12 animate-in-up md:delay-300">
+                <div class="stacked-card asymmetric-card p-12 relative overflow-hidden testimonial-card">
+                    <div class="absolute top-8 right-8 text-[#051b0e]/5">
+                        <span class="material-symbols-outlined text-8xl">format_quote</span>
+                    </div>
+                    <div class="flex gap-1 mb-8 text-primary/30">
+                        <span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+                        <span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+                        <span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+                        <span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+                        <span class="material-symbols-outlined text-sm" data-icon="star" data-weight="fill">star</span>
+                    </div>
+                    <p class="font-headline text-2xl font-bold text-on-surface leading-tight mb-6">
+                        "A transcendent return to nature."
+                    </p>
+                    <p class="text-on-surface-variant/80 text-lg leading-relaxed mb-10 italic">
+                        The most cinematic sunset I have ever witnessed from a Kawa bath. Truly world-class luxury in the heart of Cebu.
+                    </p>
+                    <div class="flex items-center gap-5">
+                        <img alt="Julian Marcus" class="size-16 rounded-full object-cover" src="./public/images/julian.jpg"/>
+                        <div>
+                            <p class="font-bold text-on-surface text-base">JULIAN MARCUS</p>
+                            <p class="text-on-surface-variant/60 text-xs font-label uppercase tracking-[0.2em]">Global Nomad</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Content Area (Tonal Immersion) -->
+    <main>
+        <!-- Curated Immersion Section (Airy / Bright) -->
+        <section id="immersions" class="section-gap px-10 bg-surface-bright">
+            <div class="max-w-[1440px] mx-auto">
+            <div class="mb-24 scroll-reveal">
+                <p class="font-label text-xs uppercase tracking-[0.4em] text-on-surface/40 font-bold mb-6">THE EXPERIENCE</p>
+                <div class="flex flex-col md:flex-row justify-between items-baseline gap-8">
+                    <h2 class="font-headline text-6xl lg:text-8xl font-black text-primary leading-tight">Curated Immersion</h2>
+                    <button class="flex items-center gap-3 font-bold text-primary hover:gap-6 transition-all text-sm uppercase tracking-[0.3em] font-label">
+                        VIEW ALL EXPERIENCES <span class="material-symbols-outlined text-xl" data-icon="arrow_forward">arrow_forward</span>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-16">
+                <!-- Card 1 (Image Overlap Concept) -->
+                <div class="group cursor-pointer scroll-reveal">
+                    <div class="aspect-[4/5] overflow-hidden organic-card mb-10 relative parallax-container">
+                        <img alt="Therapeutic Bathing" class="w-full h-full object-cover parallax-img" src="./public/images/therapeutic.jpg"/>
+                    </div>
+                    <h3 class="font-headline text-3xl font-bold text-on-surface mb-5">Therapeutic Bathing</h3>
+                    <p class="text-on-surface/70 leading-relaxed font-light text-lg">Ancient Cebuano rituals refined for modern restorative needs.</p>
+                </div>
+                <!-- Card 2 (Dropped for Rhythmic Asymmetry) -->
+                <div class="group cursor-pointer md:translate-y-32 scroll-reveal">
+                    <div class="aspect-[4/5] overflow-hidden asymmetric-card mb-10 relative parallax-container">
+                        <img alt="Coastal Foraging" class="w-full h-full object-cover parallax-img" src="./public/images/foraging.jpg"/>
+                    </div>
+                    <h3 class="font-headline text-3xl font-bold text-on-surface mb-5">Coastal Foraging</h3>
+                    <p class="text-on-surface/70 leading-relaxed font-light text-lg">Taste the edge of the sea with guided edible landscape tours.</p>
+                </div>
+                <!-- Card 3 (Elevated slightly for Staircase Effect) -->
+                <div class="group cursor-pointer md:-translate-y-16 scroll-reveal">
+                    <div class="aspect-[4/5] overflow-hidden organic-card mb-10 relative parallax-container">
+                        <img alt="Zen Meditation" class="w-full h-full object-cover parallax-img" src="./public/images/meditation.jpg"/>
+                    </div>
+                    <h3 class="font-headline text-3xl font-bold text-on-surface mb-5">Zen Meditation</h3>
+                    <p class="text-on-surface/70 leading-relaxed font-light text-lg">Find your inner stillness amidst the rustle of the palms.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Finding the Edge (Map/Location Section - High Contrast Tonal Shift) -->
+        <section id="story" class="relative">
+            <div class="grid grid-cols-1 lg:grid-cols-2">
+                <div class="bg-primary text-white p-12 lg:p-32 flex flex-col justify-center order-2 lg:order-1 scroll-reveal">
+                    <h2 class="font-headline text-7xl lg:text-[10rem] font-black mb-12 leading-[0.85] tracking-tight">Finding<br/><span class="italic font-light">the Edge.</span></h2>
+                    <p class="text-white/70 text-xl lg:text-2xl font-light leading-relaxed mb-20 max-w-xl">
+                        Located on the rugged tip of Southern Cebu, the Sanctuary is accessible only via a private coastal road. We provide a seamless transfer from Mactan International Airport.
+                    </p>
+                    <div class="space-y-12">
+                        <div class="flex items-start gap-6">
+                            <span class="material-symbols-outlined text-white/40 mt-1" data-icon="location_on">location_on</span>
+                            <div>
+                                <p class="font-bold text-2xl mb-2">SOUTHERN CEBU COASTLINE</p>
+                                <p class="text-white/40 text-lg uppercase tracking-widest font-label">Barangay Alegria, Cebu, Philippines</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-6">
+                            <span class="material-symbols-outlined text-white/40 mt-1" data-icon="flight">flight</span>
+                            <div>
+                                <p class="font-bold text-2xl mb-2">PRIVATE AIR TRANSFER</p>
+                                <p class="text-white/40 text-lg uppercase tracking-widest font-label">20-minute flight from Mactan (CEB)</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-24">
+                        <button class="bg-white text-primary px-12 py-5 rounded-full font-bold text-xl hover:bg-surface-bright transition-colors tracking-widest uppercase font-label whitespace-nowrap">
+                            PLAN YOUR ARRIVAL
+                        </button>
+                    </div>
+                </div>
+                <div class="h-[700px] lg:h-auto relative order-1 lg:order-2 overflow-hidden scroll-reveal">
+                    <img alt="Cebu Aerial View" class="w-full h-full object-cover parallax-img scale-110" src="./public/images/hero.webp"/>
+                    <!-- Interactive Map Marker -->
+                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+                        <div class="bg-white size-16 rounded-full shadow-2xl flex items-center justify-center animate-bounce">
+                            <span class="material-symbols-outlined text-primary text-4xl" data-icon="home_pin" data-weight="fill">home_pin</span>
+                        </div>
+                        <div class="mt-6 bg-white px-8 py-3 rounded-full text-primary font-bold text-base shadow-xl tracking-widest uppercase font-label">
+                            CEBU SANCTUARY
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-gap px-10 bg-surface-bright flex flex-col items-center overflow-hidden">
+            <div class="max-w-7xl mx-auto flex flex-col items-center text-center">
+            <span class="font-label text-[10px] uppercase tracking-[0.6em] text-on-surface/40 mb-10 font-bold scroll-reveal">INVITATION</span>
+            <h2 class="font-headline text-6xl lg:text-[9rem] font-bold text-primary max-w-7xl mb-12 leading-[1] tracking-tight text-center scroll-reveal">
+                Begin your <span class="italic font-light opacity-80">quiet</span><br/>
+                <span class="italic font-light opacity-80">journey</span> today.
+            </h2>
+            <p class="text-on-surface/50 text-base lg:text-lg max-w-2xl mb-16 leading-relaxed font-light scroll-reveal">
+                Limited reservations are available to ensure the purity of our silence.<br/>
+                Book your sanctuary now for 2024.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-6 scroll-reveal">
+                <button class="bg-primary text-white px-12 py-5 rounded-full font-bold text-lg tracking-widest hover:scale-105 transition-all shadow-xl whitespace-nowrap">
+                    Check Availability
+                </button>
+                <button class="bg-transparent text-primary border border-primary/40 px-12 py-5 rounded-full font-bold text-lg tracking-widest hover:border-primary transition-all whitespace-nowrap">
+                    Download Brochure
+                </button>
+            </div>
+        </div>
+        </section>
+
+        <!-- Journal Integration (Gallery with Reveal Interaction) -->
+        <section id="journal" class="section-gap px-10 bg-primary overflow-hidden">
+            <div class="max-w-7xl mx-auto">
+                <h3 class="font-label text-xs uppercase tracking-[0.5em] text-center mb-20 text-white/40 scroll-reveal">JOURNALS</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10 h-auto lg:h-[700px]">
+                    <!-- Card 1 -->
+                    <div class="h-[500px] lg:h-full organic-card-2 overflow-hidden grayscale-hover shadow-2xl relative scroll-reveal">
+                        <img class="w-full h-full object-cover" src="./public/images/gallery1.jpg"/>
+                        <div class="gallery-overlay absolute inset-0 flex flex-col justify-end items-center p-12 text-white text-center">
+                            <p class="font-label text-xs tracking-[0.4em] mb-4 opacity-70 uppercase">Oct 12, 2024</p>
+                            <h4 class="font-headline text-3xl font-bold leading-tight text-balance">The Ritual of Midnight Kawa</h4>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="h-[500px] lg:h-[85%] lg:mt-[7.5%] organic-card-1 overflow-hidden grayscale-hover shadow-2xl relative scroll-reveal">
+                        <img class="w-full h-full object-cover" src="./public/images/gallery2.jpg"/>
+                        <div class="gallery-overlay absolute inset-0 flex flex-col justify-end items-center p-12 text-white text-center">
+                            <p class="font-label text-xs tracking-[0.4em] mb-4 opacity-70 uppercase">Sept 28, 2024</p>
+                            <h4 class="font-headline text-3xl font-bold leading-tight text-balance">Architecture as a Breathing Organ</h4>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="h-[500px] lg:h-[90%] lg:mt-[-5%] organic-card-3 overflow-hidden grayscale-hover shadow-2xl relative scroll-reveal">
+                        <img class="w-full h-full object-cover" src="./public/images/gallery3.jpg"/>
+                        <div class="gallery-overlay absolute inset-0 flex flex-col justify-end items-center p-12 text-white text-center">
+                            <p class="font-label text-xs tracking-[0.4em] mb-4 opacity-70 uppercase">Sept 15, 2024</p>
+                            <h4 class="font-headline text-3xl font-bold leading-tight text-balance">The Lull of Tropical Zen</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (Glass & Editorial Finish) -->
+    <footer class="bg-surface-sand py-24 px-10 border-t border-primary/5">
+        <div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-20">
+            <div class="md:col-span-4">
+                <div class="flex items-center gap-4 mb-12">
+                    <div class="size-8 text-primary flex items-center justify-center">
+                        <img src="./public/favicon.png?v=2" alt="Cebu Sanctuary Logo" class="w-full h-full object-contain">
+                    </div>
+                    <span class="font-headline font-black text-3xl tracking-tight text-primary">Cebu Sanctuary</span>
+                </div>
+                <p class="text-on-surface/50 leading-relaxed mb-12 text-xl font-light max-w-sm">
+                    An intentional destination for the mindful traveler. Unplug, recharge, and reconnect.
+                </p>
+                <div class="flex gap-8">
+                    <a class="text-primary hover:opacity-50 transition-opacity" href="#"><span class="material-symbols-outlined text-2xl" data-icon="public">public</span></a>
+                    <a class="text-primary hover:opacity-50 transition-opacity" href="#"><span class="material-symbols-outlined text-2xl" data-icon="mail">mail</span></a>
+                    <a class="text-primary hover:opacity-50 transition-opacity" href="#"><span class="material-symbols-outlined text-2xl" data-icon="phone">phone</span></a>
+                </div>
+            </div>
+            <div class="md:col-span-2">
+                <h4 class="font-bold text-on-surface mb-10 font-label text-xs tracking-[0.4em]">DISCOVER</h4>
+                <ul class="space-y-6 text-on-surface/50 font-light text-lg">
+                    <li><a class="hover:text-primary transition-colors" href="#">Our Villas</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Dining Rituals</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Wellness Journey</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Private Events</a></li>
+                </ul>
+            </div>
+            <div class="md:col-span-2">
+                <h4 class="font-bold text-on-surface mb-10 font-label text-xs tracking-[0.4em]">SUPPORT</h4>
+                <ul class="space-y-6 text-on-surface/50 font-light text-lg">
+                    <li><a class="hover:text-primary transition-colors" href="#">Travel Advisories</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Booking Terms</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Sustainability</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="md:col-span-4">
+                <h4 class="font-bold text-on-surface mb-10 font-label text-xs tracking-[0.4em]">NEWSLETTER</h4>
+                <p class="text-on-surface/50 mb-8 italic font-light text-lg">Join the quiet luxury circle.</p>
+                <div class="relative max-w-sm">
+                    <input class="w-full bg-white/50 border-none rounded-full px-10 py-5 focus:ring-1 focus:ring-primary shadow-sm text-lg outline-none" placeholder="Email Address" type="email"/>
+                    <button class="absolute right-2 top-2 bg-primary text-white size-12 rounded-full flex items-center justify-center hover:bg-primary/90 transition-colors">
+                        <span class="material-symbols-outlined text-lg" data-icon="arrow_forward">arrow_forward</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-[1440px] mx-auto mt-32 pt-12 border-t border-primary/5 flex flex-col md:flex-row justify-between text-[11px] text-on-surface/30 tracking-[0.4em] uppercase font-label">
+            <p>© 2024 CEBU SANCTUARY. ALL RIGHTS RESERVED.</p>
+            <div class="flex gap-16 mt-8 md:mt-0">
+                <a class="hover:text-primary transition-colors" href="#">PRIVACY POLICY</a>
+                <a class="hover:text-primary transition-colors" href="#">TERMS OF SERVICE</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
